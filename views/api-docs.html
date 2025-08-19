@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Tracker – API Docs</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1> Job Application Tracker – API Documentation</h1>
+    <nav>
+      <a href="/">Home</a> |
+      <a href="/dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Authentication</h2>
+      <ul>
+        <li><strong>POST /api/auth/register</strong> – Register new user</li>
+        <li><strong>POST /api/auth/login</strong> – Login & get JWT</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>User</h2>
+      <ul>
+        <li><strong>GET /api/users/profile</strong> – Get current user profile</li>
+        <li><strong>PUT /api/users/profile</strong> – Update profile</li>
+          <li><strong>DELETE /api/users/profile</strong> – Delete account</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Applications</h2>
+      <ul>
+        <li><strong>POST /api/applications</strong> – Log new job application</li>
+        <li><strong>GET /api/applications</strong> – List applications (supports search & filter)</li>
+        <li><strong>GET /api/applications/:id</strong> – Get single application</li>
+        <li><strong>PUT /api/applications/:id</strong> – Update application</li>
+        <li><strong>DELETE /api/applications/:id</strong> – Delete application</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Companies</h2>
+      <ul>
+        <li><strong>POST /api/companies</strong> – Add new company</li>
+        <li><strong>GET /api/companies</strong> – List companies</li>
+        <li><strong>PUT /api/companies/:id</strong> – Update company info</li>
+        <li><strong>DELETE /api/companies/:id</strong> – Delete company</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Reminders</h2>
+      <ul>
+        <li><strong>POST /api/reminders</strong> – Create reminder</li>
+        <li><strong>GET /api/reminders</strong> – List reminders</li>
+        <li><strong>DELETE /api/reminders/:id</strong> – Delete reminder</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Listings</h2>
+      <ul>
+        <li><strong>POST /api/listings</strong> – Save job listing</li>
+        <li><strong>GET /api/listings</strong> – List saved listings</li>
+        <li><strong>DELETE /api/listings/:id</strong> – Remove listing</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Dashboard</h2>
+      <ul>
+        <li><strong>GET /api/dashboard</strong> – Get statistics (applications by status, timeline, etc.)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Job Application Tracker API – powered by Node.js, Express & Sequelize</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Applications</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header><h1>Applications</h1></header>
+<div class="container">
+  <h2>My Applications</h2>
+  <button onclick="loadApplications()">Refresh</button>
+  <div id="applications"></div>
+</div>
+<script type="module" src="/js/applications.js"></script>
+<script type="module">
+  import { loadApplications } from './js/applications.js';
+  document.addEventListener('DOMContentLoaded', loadApplications);
+</script>
+</body>
+</html>

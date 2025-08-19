@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+  <h1>Dashboard</h1>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/applications">Applications</a>
+    <a href="/companies">Companies</a>
+    <a href="/reminders">Reminders</a>
+    <a href="/listings">Listings</a>
+  </nav>
+</header>
+<div class="container">
+  <h2>Your Progress</h2>
+  <div id="stats"></div>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/dashboard.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', loadDashboard);
+</script>
+</body>
+</html>

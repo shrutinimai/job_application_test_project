@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Listings</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header><h1>Job Listings</h1></header>
+<div class="container">
+  <h2>Saved Listings</h2>
+  <button onclick="loadListings()">Refresh</button>
+  <div id="listings"></div>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/listings.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', loadListings);
+</script>
+</body>
+</html>

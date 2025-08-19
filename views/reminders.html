@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reminders</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header><h1>Reminders</h1></header>
+<div class="container">
+  <h2>Follow-Up Reminders</h2>
+  <button onclick="loadReminders()">Refresh</button>
+  <div id="reminders"></div>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/reminders.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', loadReminders);
+</script>
+</body>
+</html>
